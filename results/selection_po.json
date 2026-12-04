@@ -1,0 +1,23 @@
+{
+ "selected": {
+  "grpo": "grpo_b",
+  "drgrpo": "drgrpo_a",
+  "dapo": "dapo_b"
+ },
+ "val_score": {
+  "grpo_a": 0.7774516600624575,
+  "grpo_b": 0.7854177664428927,
+  "drgrpo_a": 0.8093707288604655,
+  "drgrpo_b": 0.7628257560676264,
+  "dapo_a": 0.6615304104599874,
+  "dapo_b": 0.7772112930221159
+ },
+ "best_step": {
+  "grpo_a": 275,
+  "grpo_b": 150,
+  "drgrpo_a": 275,
+  "drgrpo_b": 125,
+  "dapo_a": 300,
+  "dapo_b": 225
+ }
+}

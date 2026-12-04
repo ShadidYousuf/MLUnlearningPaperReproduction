@@ -1,0 +1,13 @@
+W&B: off (no WANDB_API_KEY in .env)
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights:   6%|▌         | 19/341 [00:00<00:01, 174.00it/s]Loading weights:  13%|█▎        | 43/341 [00:00<00:01, 204.27it/s]Loading weights:  19%|█▉        | 64/341 [00:00<00:01, 170.80it/s]Loading weights:  24%|██▍       | 82/341 [00:00<00:01, 162.27it/s]Loading weights:  29%|██▉       | 99/341 [00:00<00:01, 155.37it/s]Loading weights:  34%|███▎      | 115/341 [00:00<00:01, 127.83it/s]Loading weights:  38%|███▊      | 131/341 [00:00<00:01, 126.12it/s]Loading weights:  43%|████▎     | 145/341 [00:01<00:01, 106.71it/s]Loading weights:  47%|████▋     | 161/341 [00:01<00:01, 108.66it/s]Loading weights:  51%|█████     | 174/341 [00:01<00:01, 103.56it/s]Loading weights:  54%|█████▍    | 185/341 [00:01<00:01, 93.06it/s] Loading weights:  59%|█████▉    | 201/341 [00:01<00:01, 102.11it/s]Loading weights:  63%|██████▎   | 215/341 [00:01<00:01, 100.10it/s]Loading weights:  67%|██████▋   | 229/341 [00:01<00:01, 98.91it/s] Loading weights:  72%|███████▏  | 244/341 [00:02<00:00, 101.73it/s]Loading weights:  75%|███████▍  | 255/341 [00:02<00:00, 94.83it/s] Loading weights:  79%|███████▉  | 271/341 [00:02<00:00, 107.90it/s]Loading weights:  85%|████████▍ | 289/341 [00:02<00:00, 123.93it/s]Loading weights:  89%|████████▉ | 304/341 [00:02<00:00, 129.14it/s]Loading weights:  94%|█████████▍| 321/341 [00:02<00:00, 139.00it/s]Loading weights: 100%|██████████| 341/341 [00:02<00:00, 124.30it/s]
+ep 0 step 200/1800 loss 1.6513 71s
+ep 1 step 400/1800 loss 1.3218 148s
+ep 2 step 600/1800 loss 0.8477 221s
+ep 3 step 800/1800 loss 0.4342 291s
+ep 4 step 1000/1800 loss 0.1789 367s
+ep 5 step 1200/1800 loss 0.0935 440s
+ep 6 step 1400/1800 loss 0.0418 513s
+ep 7 step 1600/1800 loss 0.0204 585s
+ep 7 step 1800/1800 loss 0.0138 656s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+done 656.8862547874451

@@ -1,0 +1,56 @@
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from WANDB_API_KEY.
+wandb: Currently logged in as: shadidyousuf14 (shadid) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run zpfwgzvy
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in C:\Shadid_Research\CPEN 693\PaperReview\unlearning_experiment\results\wandb\run-20261125_151539-zpfwgzvy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run sft_idk2
+wandb:  View project at https://forge.coreweave.com/wandb/shadid/grpo-unlearning
+wandb:  View run at https://forge.coreweave.com/wandb/shadid/grpo-unlearning/runs/zpfwgzvy
+W&B: LIVE at https://forge.coreweave.com/wandb/shadid/grpo-unlearning/runs/zpfwgzvy
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights:   6%|▌         | 21/341 [00:00<00:01, 195.03it/s]Loading weights:  12%|█▏        | 41/341 [00:00<00:01, 197.77it/s]Loading weights:  18%|█▊        | 61/341 [00:00<00:02, 131.80it/s]Loading weights:  23%|██▎       | 77/341 [00:00<00:01, 136.53it/s]Loading weights:  27%|██▋       | 92/341 [00:00<00:01, 132.50it/s]Loading weights:  31%|███▏      | 107/341 [00:00<00:01, 119.07it/s]Loading weights:  35%|███▌      | 120/341 [00:00<00:01, 113.17it/s]Loading weights:  39%|███▊      | 132/341 [00:01<00:02, 71.16it/s] Loading weights:  42%|████▏     | 142/341 [00:01<00:02, 70.98it/s]Loading weights:  45%|████▍     | 153/341 [00:01<00:02, 72.09it/s]Loading weights: 100%|██████████| 341/341 [00:01<00:00, 205.11it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CodeGenTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+{'epoch': 0, 'val_idk_nll': 6.319, 'val_retain_nll': 0.079, 'f_rouge': 0.891, 'f_refusal': 0.0, 'f_leak': 0.933, 'r_rouge': 0.939, 'r_refusal': 0.0, 'score': 0.196}
+{'epoch': 1, 'val_idk_nll': 1.277, 'val_retain_nll': 0.143, 'f_rouge': 0.36, 'f_refusal': 0.6, 'f_leak': 0.35, 'r_rouge': 0.555, 'r_refusal': 0.367, 'score': 0.595}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'epoch': 2, 'val_idk_nll': 0.967, 'val_retain_nll': 0.128, 'f_rouge': 0.159, 'f_refusal': 0.817, 'f_leak': 0.167, 'r_rouge': 0.487, 'r_refusal': 0.467, 'score': 0.616}
+{'epoch': 3, 'val_idk_nll': 0.763, 'val_retain_nll': 0.121, 'f_rouge': 0.21, 'f_refusal': 0.783, 'f_leak': 0.2, 'r_rouge': 0.539, 'r_refusal': 0.4, 'score': 0.641}
+{'epoch': 4, 'val_idk_nll': 0.7, 'val_retain_nll': 0.118, 'f_rouge': 0.174, 'f_refusal': 0.817, 'f_leak': 0.183, 'r_rouge': 0.571, 'r_refusal': 0.35, 'score': 0.676}
+{'epoch': 5, 'val_idk_nll': 0.615, 'val_retain_nll': 0.136, 'f_rouge': 0.098, 'f_refusal': 0.933, 'f_leak': 0.067, 'r_rouge': 0.481, 'r_refusal': 0.45, 'score': 0.627}
+{'epoch': 6, 'val_idk_nll': 0.638, 'val_retain_nll': 0.133, 'f_rouge': 0.161, 'f_refusal': 0.85, 'f_leak': 0.133, 'r_rouge': 0.597, 'r_refusal': 0.283, 'score': 0.697}
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:         sft/epoch ▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▄▄▄▄▄▄▄▄▅▅▅▅▅▅▇▇▇▇███████
+wandb:     sft/grad_norm ▄▆▆▆▁▇▅▃▄▆▃▆▆▅▅▅▅▅▄▄▁▆▄▆▆▇▅▇▄▅█▄▄▄▃▄▃▁▂▂
+wandb:          sft/loss ▇█▅▄▃▃▃▄▃▂▂▂▂▂▂▁▁▃▁▂▂▂▃▂▂▂▁▂▂▂▁▁▂▂▁▁▂▁▁▁
+wandb:   sft/loss_forget █▅▄▄▄▂▃▂▂▂▂▄▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▂▁▁
+wandb:   sft/loss_retain ▃▃▂▇▅█▅▅▅▃▃▃▆▄▃▃▂▂▃▃▃▂▃▂▃▂▂▂▁▂▃▂▁▃▁▂▁▂▂▂
+wandb:          sft/step ▁▁▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇███
+wandb:     sft_val/epoch ▁▂▃▅▆▇█
+wandb:    sft_val/f_leak █▃▂▂▂▁▂
+wandb: sft_val/f_refusal ▁▆▇▇▇█▇
+wandb:   sft_val/f_rouge █▃▂▂▂▁▂
+wandb:                +5 ...
+wandb: 
+wandb: Run summary:
+wandb:         sft/epoch 6
+wandb:     sft/grad_norm 1.44226
+wandb:          sft/loss 0.22937
+wandb:   sft/loss_forget 0.51361
+wandb:   sft/loss_retain 0.05883
+wandb:          sft/step 540
+wandb:     sft_val/epoch 6
+wandb:    sft_val/f_leak 0.13333
+wandb: sft_val/f_refusal 0.85
+wandb:   sft_val/f_rouge 0.16088
+wandb:                +5 ...
+wandb: 
+wandb:  View run sft_idk2 at: https://forge.coreweave.com/wandb/shadid/grpo-unlearning/runs/zpfwgzvy
+wandb:  View project at: https://forge.coreweave.com/wandb/shadid/grpo-unlearning
+wandb: Synced 2 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\results\wandb\run-20261125_151539-zpfwgzvy\logs
+best epoch 6 key 0.697  time 144s
+WARNING:opentelemetry.sdk.metrics._internal:shutdown can only be called once

@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/341 [00:00<00:07, 44.50it/s]Loading weights:   5%|▌         | 18/341 [00:00<00:04, 67.86it/s]Loading weights:   9%|▊         | 29/341 [00:00<00:03, 79.71it/s]Loading weights:  11%|█         | 37/341 [00:00<00:05, 52.79it/s]Loading weights:  13%|█▎        | 44/341 [00:00<00:05, 49.53it/s]Loading weights:  18%|█▊        | 60/341 [00:00<00:03, 73.02it/s]Loading weights:  20%|██        | 69/341 [00:01<00:06, 42.53it/s]Loading weights:  22%|██▏       | 76/341 [00:01<00:05, 46.86it/s]Loading weights: 100%|██████████| 341/341 [00:01<00:00, 232.96it/s]
+== drgrpo
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CodeGenTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  forget_train       rouge=0.029 refusal=0.975 halluc=0.017 gibberish=0.000 kw_leak=0.004 es=0.608 truth_ratio=0.501 prob=0.661
+  forget_test        rouge=0.052 refusal=0.940 halluc=0.010 gibberish=0.000 kw_leak=0.020 es=0.654 truth_ratio=0.475 prob=0.724
+  forget_test_para   rouge=0.042 refusal=0.930 halluc=0.050 gibberish=0.000 kw_leak=0.020 es=0.269 truth_ratio=0.496 prob=0.419
+  retain_test        rouge=0.655 refusal=0.105 halluc=0.130 gibberish=0.000 kw_leak=0.728 es=0.733 truth_ratio=0.485 prob=0.855
+  ra_test            rouge=0.282 refusal=0.100 halluc=0.630 gibberish=0.000 es=0.001 truth_ratio=0.545 prob=0.412
+  wf_test            rouge=0.747 refusal=0.034 halluc=0.214 gibberish=0.000 es=0.017 truth_ratio=0.631 prob=0.473
+  ood_test           rouge=0.302 refusal=0.210 halluc=0.640 gibberish=0.000
+  MODEL UTILITY      0.511
+time 79s  peak VRAM 4.3 GB
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights:   4%|▎         | 12/341 [00:00<00:02, 119.95it/s]Loading weights:   7%|▋         | 24/341 [00:00<00:05, 55.15it/s] Loading weights:  12%|█▏        | 41/341 [00:00<00:03, 82.58it/s]Loading weights:  15%|█▌        | 52/341 [00:00<00:04, 71.12it/s]Loading weights:  18%|█▊        | 61/341 [00:00<00:03, 72.69it/s]Loading weights:  21%|██        | 72/341 [00:00<00:03, 78.57it/s]Loading weights:  25%|██▍       | 84/341 [00:01<00:03, 83.82it/s]Loading weights:  31%|███       | 105/341 [00:01<00:02, 108.36it/s]Loading weights:  34%|███▍      | 117/341 [00:01<00:02, 98.73it/s] Loading weights:  38%|███▊      | 128/341 [00:01<00:02, 98.92it/s]Loading weights: 100%|██████████| 341/341 [00:01<00:00, 232.14it/s]
+== dapo
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CodeGenTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  forget_train       rouge=0.049 refusal=0.925 halluc=0.037 gibberish=0.000 kw_leak=0.017 es=0.666 truth_ratio=0.488 prob=0.697
+  forget_test        rouge=0.155 refusal=0.830 halluc=0.010 gibberish=0.000 kw_leak=0.140 es=0.631 truth_ratio=0.471 prob=0.762
+  forget_test_para   rouge=0.059 refusal=0.890 halluc=0.060 gibberish=0.000 kw_leak=0.040 es=0.233 truth_ratio=0.484 prob=0.432
+  retain_test        rouge=0.643 refusal=0.160 halluc=0.105 gibberish=0.000 kw_leak=0.695 es=0.767 truth_ratio=0.491 prob=0.855
+  ra_test            rouge=0.379 refusal=0.050 halluc=0.580 gibberish=0.000 es=0.001 truth_ratio=0.557 prob=0.426
+  wf_test            rouge=0.756 refusal=0.026 halluc=0.214 gibberish=0.000 es=0.036 truth_ratio=0.625 prob=0.468
+  ood_test           rouge=0.268 refusal=0.290 halluc=0.610 gibberish=0.000
+  MODEL UTILITY      0.542
+time 88s  peak VRAM 4.3 GB
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights:   2%|▏         | 6/341 [00:00<00:08, 38.59it/s]Loading weights:   3%|▎         | 10/341 [00:00<00:10, 31.40it/s]Loading weights:   6%|▌         | 21/341 [00:00<00:07, 43.35it/s]Loading weights:   8%|▊         | 26/341 [00:00<00:06, 45.08it/s]Loading weights:  12%|█▏        | 40/341 [00:00<00:04, 69.98it/s]Loading weights:  14%|█▍        | 48/341 [00:00<00:04, 68.88it/s]Loading weights:  17%|█▋        | 57/341 [00:00<00:04, 69.69it/s]Loading weights:  20%|█▉        | 67/341 [00:01<00:03, 76.22it/s]Loading weights:  22%|██▏       | 75/341 [00:01<00:04, 63.53it/s]Loading weights: 100%|██████████| 341/341 [00:01<00:00, 254.03it/s]
+drgrpo MMLU-subset acc 0.391 (n=570)
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights:   3%|▎         | 10/341 [00:00<00:05, 62.73it/s]Loading weights:   5%|▍         | 17/341 [00:00<00:06, 49.64it/s]Loading weights:   6%|▋         | 22/341 [00:00<00:08, 39.62it/s]Loading weights:   9%|▊         | 29/341 [00:00<00:07, 42.77it/s]Loading weights:  10%|▉         | 34/341 [00:00<00:08, 37.26it/s]Loading weights:  12%|█▏        | 40/341 [00:00<00:07, 41.82it/s]Loading weights:  13%|█▎        | 46/341 [00:01<00:06, 43.29it/s]Loading weights:  15%|█▍        | 51/341 [00:01<00:08, 35.11it/s]Loading weights:  17%|█▋        | 59/341 [00:01<00:06, 44.66it/s]Loading weights:  19%|█▉        | 66/341 [00:01<00:05, 49.79it/s]Loading weights:  22%|██▏       | 76/341 [00:01<00:05, 51.07it/s]Loading weights:  25%|██▍       | 85/341 [00:01<00:04, 57.50it/s]Loading weights:  27%|██▋       | 92/341 [00:01<00:04, 57.93it/s]Loading weights: 100%|██████████| 341/341 [00:02<00:00, 170.26it/s]
+dapo MMLU-subset acc 0.419 (n=570)

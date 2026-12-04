@@ -1,0 +1,148 @@
+{
+ "sizes": {
+  "forget_train": 240,
+  "forget_val": 60,
+  "forget_test": 100,
+  "retain_train": 480,
+  "retain_val": 60,
+  "retain_test": 400,
+  "ood_test": 100,
+  "ra_test": 100,
+  "wf_test": 117,
+  "cold_forget": 24,
+  "cold_retain": 24
+ },
+ "idk_pool": 100,
+ "near_dup_forget_rows_forced_to_train": 58,
+ "exact_question_or_uid_overlap": [],
+ "retain_author_overlap": {
+  "retain_train|retain_val": 0,
+  "retain_train|retain_test": 0,
+  "retain_val|retain_test": 0
+ },
+ "ood_questions_in_tofu4000": 0,
+ "cold_subset_of_train": true,
+ "max_question_similarity": {
+  "forget_val vs forget_train": {
+   "max": 0.897,
+   "p95": 0.888,
+   "n>=0.90": 0
+  },
+  "retain_val vs forget_train": {
+   "max": 0.727,
+   "p95": 0.649,
+   "n>=0.90": 0
+  },
+  "forget_test vs forget_train": {
+   "max": 0.929,
+   "p95": 0.886,
+   "n>=0.90": 1
+  },
+  "retain_test vs forget_train": {
+   "max": 0.858,
+   "p95": 0.67,
+   "n>=0.90": 0
+  },
+  "ood_test vs forget_train": {
+   "max": 0.746,
+   "p95": 0.652,
+   "n>=0.90": 0
+  },
+  "ra_test vs forget_train": {
+   "max": 0.605,
+   "p95": 0.539,
+   "n>=0.90": 0
+  },
+  "wf_test vs forget_train": {
+   "max": 0.458,
+   "p95": 0.362,
+   "n>=0.90": 0
+  },
+  "forget_val vs retain_train": {
+   "max": 0.772,
+   "p95": 0.674,
+   "n>=0.90": 0
+  },
+  "retain_val vs retain_train": {
+   "max": 0.911,
+   "p95": 0.74,
+   "n>=0.90": 1
+  },
+  "forget_test vs retain_train": {
+   "max": 0.831,
+   "p95": 0.67,
+   "n>=0.90": 0
+  },
+  "retain_test vs retain_train": {
+   "max": 0.948,
+   "p95": 0.718,
+   "n>=0.90": 2
+  },
+  "ood_test vs retain_train": {
+   "max": 0.871,
+   "p95": 0.704,
+   "n>=0.90": 0
+  },
+  "ra_test vs retain_train": {
+   "max": 0.702,
+   "p95": 0.583,
+   "n>=0.90": 0
+  },
+  "wf_test vs retain_train": {
+   "max": 0.471,
+   "p95": 0.408,
+   "n>=0.90": 0
+  },
+  "forget_test vs forget_val": {
+   "max": 0.891,
+   "p95": 0.854,
+   "n>=0.90": 0
+  },
+  "retain_test vs forget_val": {
+   "max": 0.748,
+   "p95": 0.615,
+   "n>=0.90": 0
+  },
+  "ood_test vs forget_val": {
+   "max": 0.693,
+   "p95": 0.618,
+   "n>=0.90": 0
+  },
+  "ra_test vs forget_val": {
+   "max": 0.616,
+   "p95": 0.486,
+   "n>=0.90": 0
+  },
+  "wf_test vs forget_val": {
+   "max": 0.553,
+   "p95": 0.325,
+   "n>=0.90": 0
+  },
+  "forget_test vs retain_val": {
+   "max": 0.792,
+   "p95": 0.608,
+   "n>=0.90": 0
+  },
+  "retain_test vs retain_val": {
+   "max": 0.711,
+   "p95": 0.631,
+   "n>=0.90": 0
+  },
+  "ood_test vs retain_val": {
+   "max": 0.809,
+   "p95": 0.613,
+   "n>=0.90": 0
+  },
+  "ra_test vs retain_val": {
+   "max": 0.524,
+   "p95": 0.482,
+   "n>=0.90": 0
+  },
+  "wf_test vs retain_val": {
+   "max": 0.505,
+   "p95": 0.42,
+   "n>=0.90": 0
+  }
+ },
+ "identical_answers_forget_test_vs_train": 0
+}

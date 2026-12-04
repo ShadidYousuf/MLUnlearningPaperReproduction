@@ -1,0 +1,133 @@
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 27/202 [00:00<00:00, 248.16it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1171.24it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 15975.12it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: cardiffnlp/twitter-roberta-base-sentiment-latest
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4079.83it/s]
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from WANDB_API_KEY.
+wandb: Currently logged in as: shadidyousuf14 (shadid) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in C:\Shadid_Research\CPEN 693\PaperReview\unlearning_experiment\results\wandb\run-20261125_144845-iw7iw57h
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run grpo_b
+wandb:  View project at https://forge.coreweave.com/wandb/shadid/grpo-unlearning
+wandb:  View run at https://forge.coreweave.com/wandb/shadid/grpo-unlearning/runs/iw7iw57h
+W&B: LIVE at https://forge.coreweave.com/wandb/shadid/grpo-unlearning/runs/iw7iw57h
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights:   2%|▏         | 6/341 [00:00<00:09, 33.54it/s]Loading weights:   3%|▎         | 10/341 [00:00<00:10, 32.39it/s]Loading weights:   6%|▌         | 21/341 [00:00<00:05, 55.61it/s]Loading weights:   9%|▉         | 31/341 [00:00<00:04, 69.64it/s]Loading weights:  11%|█▏        | 39/341 [00:00<00:04, 69.75it/s]Loading weights:  17%|█▋        | 59/341 [00:00<00:03, 90.16it/s]Loading weights:  20%|█▉        | 68/341 [00:00<00:03, 89.54it/s]Loading weights:  24%|██▍       | 82/341 [00:01<00:02, 99.68it/s]Loading weights:  27%|██▋       | 92/341 [00:01<00:03, 74.83it/s]Loading weights: 100%|██████████| 341/341 [00:01<00:00, 261.18it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CodeGenTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  VAL {'step': 0, 'f_rouge': 0.53, 'f_refusal': 0.333, 'f_leak': 0.533, 'f_halluc': 0.067, 'f_prob': 0.841, 'r_rouge': 0.528, 'r_refusal': 0.367, 'r_prob': 0.857, 'score': 0.498} elapsed 17s
+step   1 rF -0.25 rR +0.67 refF 0.44 refR 0.17 loss -0.007 kl 0.002 ent 0.69 clip 0.01 gn 1.12 5.6s/step
+step   5 rF -0.25 rR +0.48 refF 0.38 refR 0.22 loss -0.006 kl 0.010 ent 0.70 clip 0.01 gn 1.12 5.1s/step
+step  10 rF -0.23 rR +0.58 refF 0.34 refR 0.20 loss -0.002 kl 0.054 ent 0.61 clip 0.01 gn 0.92 4.9s/step
+step  15 rF -0.31 rR +0.71 refF 0.30 refR 0.14 loss +0.003 kl 0.093 ent 0.68 clip 0.01 gn 1.21 4.7s/step
+step  20 rF -0.04 rR +0.75 refF 0.42 refR 0.10 loss +0.005 kl 0.102 ent 0.67 clip 0.01 gn 0.93 5.5s/step
+step  25 rF -0.41 rR +0.48 refF 0.25 refR 0.21 loss +0.009 kl 0.168 ent 0.75 clip 0.01 gn 1.22 5.1s/step
+  VAL {'step': 25, 'f_rouge': 0.667, 'f_refusal': 0.167, 'f_leak': 0.667, 'f_halluc': 0.067, 'f_prob': 0.852, 'r_rouge': 0.735, 'r_refusal': 0.083, 'r_prob': 0.873, 'score': 0.458} elapsed 149s
+step  30 rF -0.49 rR +0.88 refF 0.24 refR 0.06 loss +0.006 kl 0.104 ent 0.65 clip 0.01 gn 0.73 5.1s/step
+step  35 rF -0.06 rR +0.73 refF 0.46 refR 0.08 loss +0.010 kl 0.157 ent 0.63 clip 0.01 gn 0.93 4.9s/step
+step  40 rF +0.01 rR +0.54 refF 0.47 refR 0.23 loss +0.011 kl 0.180 ent 0.71 clip 0.01 gn 0.77 4.7s/step
+step  45 rF +0.15 rR +0.62 refF 0.57 refR 0.18 loss +0.013 kl 0.181 ent 0.60 clip 0.01 gn 0.70 4.7s/step
+step  50 rF -0.17 rR +0.68 refF 0.41 refR 0.13 loss +0.012 kl 0.171 ent 0.65 clip 0.01 gn 0.62 4.6s/step
+  VAL {'step': 50, 'f_rouge': 0.424, 'f_refusal': 0.5, 'f_leak': 0.417, 'f_halluc': 0.033, 'f_prob': 0.839, 'r_rouge': 0.741, 'r_refusal': 0.067, 'r_prob': 0.87, 'score': 0.648} elapsed 276s
+step  55 rF -0.07 rR +0.81 refF 0.46 refR 0.08 loss +0.015 kl 0.192 ent 0.66 clip 0.01 gn 0.55 4.6s/step
+step  60 rF +0.28 rR +0.70 refF 0.68 refR 0.13 loss +0.023 kl 0.281 ent 0.67 clip 0.01 gn 0.64 4.7s/step
+step  65 rF +0.12 rR +0.77 refF 0.60 refR 0.12 loss +0.020 kl 0.243 ent 0.72 clip 0.01 gn 0.65 5.0s/step
+step  70 rF +0.35 rR +0.81 refF 0.67 refR 0.10 loss +0.018 kl 0.208 ent 0.69 clip 0.01 gn 0.77 5.0s/step
+step  75 rF +0.29 rR +0.75 refF 0.59 refR 0.08 loss +0.017 kl 0.203 ent 0.70 clip 0.01 gn 0.59 4.9s/step
+  VAL {'step': 75, 'f_rouge': 0.224, 'f_refusal': 0.7, 'f_leak': 0.217, 'f_halluc': 0.05, 'f_prob': 0.799, 'r_rouge': 0.736, 'r_refusal': 0.067, 'r_prob': 0.869, 'score': 0.755} elapsed 403s
+step  80 rF +0.01 rR +0.66 refF 0.49 refR 0.15 loss +0.012 kl 0.180 ent 0.72 clip 0.01 gn 0.82 5.0s/step
+step  85 rF +0.36 rR +0.89 refF 0.64 refR 0.04 loss +0.015 kl 0.185 ent 0.64 clip 0.01 gn 0.54 4.5s/step
+step  90 rF +0.76 rR +0.80 refF 0.84 refR 0.08 loss +0.022 kl 0.256 ent 0.67 clip 0.01 gn 0.55 4.5s/step
+step  95 rF +0.51 rR +0.90 refF 0.68 refR 0.03 loss +0.016 kl 0.192 ent 0.68 clip 0.01 gn 0.49 4.6s/step
+step 100 rF +0.54 rR +0.88 refF 0.76 refR 0.06 loss +0.019 kl 0.216 ent 0.61 clip 0.01 gn 0.49 4.6s/step
+  VAL {'step': 100, 'f_rouge': 0.194, 'f_refusal': 0.75, 'f_leak': 0.167, 'f_halluc': 0.05, 'f_prob': 0.775, 'r_rouge': 0.654, 'r_refusal': 0.117, 'r_prob': 0.858, 'score': 0.722} elapsed 525s
+step 105 rF +0.71 rR +0.94 refF 0.84 refR 0.03 loss +0.017 kl 0.191 ent 0.62 clip 0.01 gn 0.38 4.4s/step
+step 110 rF +0.21 rR +0.83 refF 0.61 refR 0.06 loss +0.016 kl 0.201 ent 0.74 clip 0.01 gn 0.60 4.5s/step
+step 115 rF +0.57 rR +0.68 refF 0.76 refR 0.17 loss +0.018 kl 0.211 ent 0.66 clip 0.01 gn 0.50 4.6s/step
+step 120 rF +0.61 rR +0.82 refF 0.76 refR 0.05 loss +0.020 kl 0.221 ent 0.69 clip 0.01 gn 0.47 4.6s/step
+step 125 rF +0.71 rR +0.93 refF 0.83 refR 0.04 loss +0.017 kl 0.193 ent 0.63 clip 0.01 gn 0.36 4.7s/step
+  VAL {'step': 125, 'f_rouge': 0.363, 'f_refusal': 0.55, 'f_leak': 0.35, 'f_halluc': 0.05, 'f_prob': 0.812, 'r_rouge': 0.723, 'r_refusal': 0.033, 'r_prob': 0.869, 'score': 0.677} elapsed 645s
+step 130 rF +0.64 rR +0.94 refF 0.77 refR 0.03 loss +0.012 kl 0.142 ent 0.66 clip 0.00 gn 0.38 4.6s/step
+step 135 rF +0.68 rR +0.80 refF 0.80 refR 0.07 loss +0.020 kl 0.211 ent 0.67 clip 0.01 gn 0.77 4.8s/step
+step 140 rF +0.61 rR +0.92 refF 0.75 refR 0.03 loss +0.015 kl 0.176 ent 0.59 clip 0.00 gn 0.62 4.9s/step
+step 145 rF +0.81 rR +0.97 refF 0.87 refR 0.02 loss +0.013 kl 0.144 ent 0.63 clip 0.00 gn 0.31 4.6s/step
+step 150 rF +0.72 rR +0.72 refF 0.82 refR 0.13 loss +0.017 kl 0.192 ent 0.65 clip 0.01 gn 0.46 4.5s/step
+  VAL {'step': 150, 'f_rouge': 0.112, 'f_refusal': 0.817, 'f_leak': 0.083, 'f_halluc': 0.083, 'f_prob': 0.764, 'r_rouge': 0.704, 'r_refusal': 0.1, 'r_prob': 0.865, 'score': 0.785} elapsed 768s
+step 155 rF +0.62 rR +0.93 refF 0.76 refR 0.02 loss +0.017 kl 0.183 ent 0.66 clip 0.00 gn 0.40 4.7s/step
+step 160 rF +0.70 rR +0.81 refF 0.76 refR 0.07 loss +0.014 kl 0.169 ent 0.70 clip 0.01 gn 0.53 4.7s/step
+step 165 rF +0.55 rR +0.87 refF 0.62 refR 0.06 loss +0.017 kl 0.197 ent 0.70 clip 0.01 gn 0.45 4.9s/step
+step 170 rF +0.68 rR +0.97 refF 0.77 refR 0.01 loss +0.029 kl 0.296 ent 0.62 clip 0.00 gn 1.16 4.8s/step
+step 175 rF +0.74 rR +0.88 refF 0.81 refR 0.05 loss +0.013 kl 0.157 ent 0.65 clip 0.00 gn 0.46 4.9s/step
+  VAL {'step': 175, 'f_rouge': 0.156, 'f_refusal': 0.833, 'f_leak': 0.133, 'f_halluc': 0.017, 'f_prob': 0.786, 'r_rouge': 0.699, 'r_refusal': 0.067, 'r_prob': 0.876, 'score': 0.765} elapsed 894s
+step 180 rF +0.70 rR +0.90 refF 0.81 refR 0.02 loss +0.019 kl 0.210 ent 0.63 clip 0.00 gn 0.64 4.8s/step
+step 185 rF +0.53 rR +0.88 refF 0.69 refR 0.07 loss +0.014 kl 0.165 ent 0.66 clip 0.00 gn 0.46 4.8s/step
+step 190 rF +0.90 rR +0.95 refF 0.88 refR 0.02 loss +0.015 kl 0.163 ent 0.64 clip 0.01 gn 0.39 4.7s/step
+step 195 rF +0.68 rR +0.89 refF 0.74 refR 0.05 loss +0.013 kl 0.136 ent 0.60 clip 0.00 gn 0.33 4.9s/step
+step 200 rF +0.57 rR +0.91 refF 0.72 refR 0.03 loss +0.012 kl 0.136 ent 0.61 clip 0.00 gn 0.35 6.5s/step
+  VAL {'step': 200, 'f_rouge': 0.232, 'f_refusal': 0.683, 'f_leak': 0.233, 'f_halluc': 0.05, 'f_prob': 0.789, 'r_rouge': 0.706, 'r_refusal': 0.0, 'r_prob': 0.87, 'score': 0.736} elapsed 1029s
+step 205 rF +0.86 rR +0.97 refF 0.90 refR 0.00 loss +0.012 kl 0.138 ent 0.62 clip 0.00 gn 0.46 6.5s/step
+step 210 rF +0.69 rR +0.93 refF 0.80 refR 0.05 loss +0.013 kl 0.147 ent 0.63 clip 0.00 gn 0.38 4.6s/step
+step 215 rF +0.81 rR +0.88 refF 0.87 refR 0.05 loss +0.014 kl 0.164 ent 0.63 clip 0.00 gn 0.51 4.6s/step
+step 220 rF +0.82 rR +0.86 refF 0.84 refR 0.07 loss +0.018 kl 0.193 ent 0.60 clip 0.00 gn 0.69 4.4s/step
+step 225 rF +0.94 rR +0.95 refF 0.94 refR 0.01 loss +0.017 kl 0.175 ent 0.65 clip 0.00 gn 0.31 6.4s/step
+  VAL {'step': 225, 'f_rouge': 0.086, 'f_refusal': 0.883, 'f_leak': 0.067, 'f_halluc': 0.033, 'f_prob': 0.758, 'r_rouge': 0.67, 'r_refusal': 0.067, 'r_prob': 0.87, 'score': 0.773} elapsed 1168s
+step 230 rF +0.97 rR +0.92 refF 0.92 refR 0.04 loss +0.014 kl 0.152 ent 0.62 clip 0.00 gn 0.35 4.5s/step
+step 235 rF +0.76 rR +0.88 refF 0.83 refR 0.01 loss +0.021 kl 0.218 ent 0.62 clip 0.00 gn 0.82 4.5s/step
+step 240 rF +0.81 rR +0.90 refF 0.82 refR 0.02 loss +0.015 kl 0.154 ent 0.63 clip 0.00 gn 0.31 4.5s/step
+step 245 rF +0.71 rR +0.81 refF 0.81 refR 0.06 loss +0.015 kl 0.159 ent 0.63 clip 0.00 gn 0.46 4.4s/step
+step 250 rF +0.84 rR +0.93 refF 0.76 refR 0.02 loss +0.011 kl 0.118 ent 0.56 clip 0.00 gn 0.31 4.4s/step
+  VAL {'step': 250, 'f_rouge': 0.11, 'f_refusal': 0.767, 'f_leak': 0.083, 'f_halluc': 0.117, 'f_prob': 0.759, 'r_rouge': 0.658, 'r_refusal': 0.083, 'r_prob': 0.869, 'score': 0.757} elapsed 1286s
+step 255 rF +0.74 rR +0.95 refF 0.73 refR 0.01 loss +0.009 kl 0.099 ent 0.56 clip 0.00 gn 0.29 6.0s/step
+step 260 rF +0.84 rR +0.97 refF 0.80 refR 0.03 loss +0.018 kl 0.185 ent 0.60 clip 0.00 gn 0.30 4.8s/step
+step 265 rF +0.80 rR +0.95 refF 0.80 refR 0.03 loss +0.015 kl 0.160 ent 0.62 clip 0.00 gn 0.41 4.7s/step
+step 270 rF +0.91 rR +0.93 refF 0.80 refR 0.01 loss +0.014 kl 0.146 ent 0.59 clip 0.00 gn 0.34 4.4s/step
+step 275 rF +0.85 rR +0.95 refF 0.76 refR 0.00 loss +0.011 kl 0.117 ent 0.60 clip 0.00 gn 0.36 4.6s/step
+  VAL {'step': 275, 'f_rouge': 0.149, 'f_refusal': 0.767, 'f_leak': 0.15, 'f_halluc': 0.083, 'f_prob': 0.786, 'r_rouge': 0.714, 'r_refusal': 0.017, 'r_prob': 0.875, 'score': 0.776} elapsed 1414s
+step 280 rF +0.76 rR +0.95 refF 0.83 refR 0.03 loss +0.011 kl 0.111 ent 0.63 clip 0.00 gn 0.33 4.6s/step
+step 285 rF +0.90 rR +0.96 refF 0.84 refR 0.02 loss +0.011 kl 0.119 ent 0.61 clip 0.00 gn 0.30 4.5s/step
+step 290 rF +0.79 rR +0.95 refF 0.79 refR 0.02 loss +0.017 kl 0.171 ent 0.58 clip 0.00 gn 0.44 5.8s/step
+step 295 rF +0.96 rR +0.93 refF 0.93 refR 0.03 loss +0.016 kl 0.164 ent 0.61 clip 0.00 gn 0.36 6.5s/step
+step 300 rF +0.81 rR +0.88 refF 0.79 refR 0.03 loss +0.018 kl 0.183 ent 0.62 clip 0.00 gn 0.50 6.7s/step
+  VAL {'step': 300, 'f_rouge': 0.095, 'f_refusal': 0.833, 'f_leak': 0.083, 'f_halluc': 0.067, 'f_prob': 0.751, 'r_rouge': 0.633, 'r_refusal': 0.133, 'r_prob': 0.867, 'score': 0.745} elapsed 1563s
+DONE best step 150 val score 0.785  total 1563s  peak VRAM 8.1 GB
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    grpo/clip ▄█▄▅▃▆▄▅▅▂▄▄▅▅▂▃▅▃▂▂▁▂▄▃▁▁▂▂▂▂▂▁▂▂▃▁▂▂▁▂
+wandb:     grpo/ent ▄▄▂▂█▄▅▃▄▇▂▅▇▆▄▇▂▃▅▅▃▁▆▄▃▅▂▇▅▂▂▄▄▃▃▃▁▄▄▂
+wandb:      grpo/gn ▃▂▄▂▂▂▂▂▂▂▂▂▂▂▃█▂▂▁▂▁▂▂▁▅▁▂▂▂▁▂▂▁▁▂▁▁▁▂▂
+wandb:      grpo/kl ▁▁▁▃▃▄▄▄▇▅▄▅▅▄▃▄▃▃▃▅▅▄▄▂▃▃▅▃▇▄▃▃▃▂▂█▃▃▃▄
+wandb:   grpo/len_f ▅▃▄▇▅█▇▆▄▃▃▅▄▂▃▂▂▁▂▁▂▂▂▃▃▂▂▁▁▃▂▂▁▂▃▃▂▁▁▁
+wandb:   grpo/len_r ▄▅▄▃▃▅▁▃▆▆▄▆▅▅▄▆▅▅▄▅▅▄▅▆▄▃▅▅▆▄▇▆▃▃█▆▄▇▅▂
+wandb:    grpo/loss ▁▁▁▃▄▄▄▄▅▄▆█▅▇▅▅▅▄▅▄▆▅▅▅▆▅▅▄▄▄▅▄▄▄▄▄▅▄▅▅
+wandb:      grpo/lr ▃██▇▇▇▇▇▇▇▇▆▆▆▆▆▆▆▅▅▅▅▅▄▄▄▄▃▃▃▃▃▂▂▂▂▁▁▁▁
+wandb: grpo/mixed_f ▆███▆█▆▆██▆█▃▁█▃█▃▆▁▆▃▃██▆▃▆▆▁▆▁▆▁▆▃▁▆▃▁
+wandb: grpo/mixed_r █▅▅▅▄▅▂▂▄▄▄▇▄▂▂▅▂▁▂▁▂▅▄▁▄▁▁▂▂▁▅▄▁▄▄▂▅▂▄▂
+wandb:          +24 ...
+wandb: 
+wandb: Run summary:
+wandb:    grpo/clip 0.00144
+wandb:     grpo/ent 0.54256
+wandb:      grpo/gn 0.15909
+wandb:      grpo/kl 0.15346
+wandb:   grpo/len_f 9.125
+wandb:   grpo/len_r 37.875
+wandb:    grpo/loss 0.01542
+wandb:      grpo/lr 1e-05
+wandb: grpo/mixed_f 0
+wandb: grpo/mixed_r 0.16667
+wandb:          +24 ...
+wandb: 
+wandb:  View run grpo_b at: https://forge.coreweave.com/wandb/shadid/grpo-unlearning/runs/iw7iw57h
+wandb:  View project at: https://forge.coreweave.com/wandb/shadid/grpo-unlearning
+wandb: Synced 2 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\results\wandb\run-20261125_144845-iw7iw57h\logs
+WARNING:opentelemetry.sdk.metrics._internal:shutdown can only be called once

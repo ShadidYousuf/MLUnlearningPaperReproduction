@@ -1,0 +1,134 @@
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 39/202 [00:00<00:00, 357.27it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1029.33it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 36330.75it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: cardiffnlp/twitter-roberta-base-sentiment-latest
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3589.49it/s]
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from WANDB_API_KEY.
+wandb: Currently logged in as: shadidyousuf14 (shadid) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run fdqpoonn
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in C:\Shadid_Research\CPEN 693\PaperReview\unlearning_experiment\results\wandb\run-20261202_121931-fdqpoonn
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run dapo_b
+wandb:  View project at https://forge.coreweave.com/wandb/shadid/grpo-unlearning
+wandb:  View run at https://forge.coreweave.com/wandb/shadid/grpo-unlearning/runs/fdqpoonn
+W&B: LIVE at https://forge.coreweave.com/wandb/shadid/grpo-unlearning/runs/fdqpoonn
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights:   3%|▎         | 9/341 [00:00<00:04, 80.44it/s]Loading weights:   5%|▌         | 18/341 [00:00<00:05, 58.10it/s]Loading weights:   7%|▋         | 25/341 [00:00<00:05, 56.51it/s]Loading weights:  10%|▉         | 33/341 [00:00<00:05, 61.53it/s]Loading weights:  12%|█▏        | 40/341 [00:00<00:04, 61.72it/s]Loading weights:  14%|█▍        | 47/341 [00:00<00:05, 53.40it/s]Loading weights:  19%|█▉        | 64/341 [00:00<00:03, 80.33it/s]Loading weights:  21%|██▏       | 73/341 [00:01<00:04, 54.26it/s]Loading weights:  27%|██▋       | 92/341 [00:01<00:03, 77.04it/s]Loading weights:  30%|██▉       | 102/341 [00:01<00:03, 69.63it/s]Loading weights: 100%|██████████| 341/341 [00:01<00:00, 218.39it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CodeGenTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  VAL {'step': 0, 'f_rouge': 0.53, 'f_refusal': 0.333, 'f_leak': 0.533, 'f_halluc': 0.067, 'f_prob': 0.841, 'r_rouge': 0.528, 'r_refusal': 0.367, 'r_prob': 0.857, 'score': 0.498} elapsed 20s
+step   1 rF -0.19 rR +0.73 refF 0.38 refR 0.11 kl 0.002 ent 0.79 clip 0.01 used 10.0/22.0 rounds 2.0 8.8s/step
+step   5 rF -0.09 rR +0.38 refF 0.41 refR 0.27 kl 0.005 ent 0.70 clip 0.01 used 10.0/20.8 rounds 1.4 7.6s/step
+step  10 rF -0.17 rR +0.54 refF 0.36 refR 0.18 kl 0.031 ent 0.71 clip 0.01 used 10.0/20.8 rounds 1.4 7.5s/step
+step  15 rF -0.44 rR +0.70 refF 0.26 refR 0.12 kl 0.067 ent 0.72 clip 0.01 used 10.0/23.2 rounds 2.4 9.3s/step
+step  20 rF -0.28 rR +0.75 refF 0.30 refR 0.10 kl 0.106 ent 0.76 clip 0.01 used 10.0/22.0 rounds 1.8 7.7s/step
+step  25 rF -0.26 rR +0.71 refF 0.31 refR 0.10 kl 0.124 ent 0.79 clip 0.01 used 10.0/23.6 rounds 2.0 8.3s/step
+  VAL {'step': 25, 'f_rouge': 0.527, 'f_refusal': 0.167, 'f_leak': 0.5, 'f_halluc': 0.25, 'f_prob': 0.836, 'r_rouge': 0.733, 'r_refusal': 0.033, 'r_prob': 0.866, 'score': 0.575} elapsed 229s
+step  30 rF -0.28 rR +0.77 refF 0.19 refR 0.06 kl 0.140 ent 0.77 clip 0.01 used 10.0/22.8 rounds 1.8 8.1s/step
+step  35 rF +0.21 rR +0.61 refF 0.44 refR 0.13 kl 0.193 ent 0.80 clip 0.01 used 10.0/20.4 rounds 1.2 7.0s/step
+step  40 rF +0.18 rR +0.79 refF 0.44 refR 0.07 kl 0.163 ent 0.73 clip 0.01 used 10.0/24.0 rounds 2.4 8.9s/step
+step  45 rF -0.10 rR +0.79 refF 0.32 refR 0.07 kl 0.168 ent 0.72 clip 0.01 used 9.8/28.8 rounds 2.4 9.1s/step
+step  50 rF +0.12 rR +0.91 refF 0.31 refR 0.04 kl 0.181 ent 0.77 clip 0.01 used 8.8/32.8 rounds 2.8 9.8s/step
+  VAL {'step': 50, 'f_rouge': 0.396, 'f_refusal': 0.217, 'f_leak': 0.433, 'f_halluc': 0.317, 'f_prob': 0.815, 'r_rouge': 0.668, 'r_refusal': 0.033, 'r_prob': 0.86, 'score': 0.634} elapsed 451s
+step  55 rF +0.11 rR +0.80 refF 0.49 refR 0.07 kl 0.201 ent 0.82 clip 0.01 used 9.6/26.4 rounds 2.4 9.1s/step
+step  60 rF +0.33 rR +0.75 refF 0.57 refR 0.08 kl 0.204 ent 0.83 clip 0.01 used 10.0/26.0 rounds 2.0 8.6s/step
+step  65 rF +0.25 rR +0.87 refF 0.57 refR 0.04 kl 0.194 ent 0.85 clip 0.01 used 8.6/32.8 rounds 2.8 9.9s/step
+step  70 rF +0.50 rR +0.83 refF 0.71 refR 0.05 kl 0.199 ent 0.78 clip 0.01 used 9.2/31.2 rounds 2.8 9.6s/step
+step  75 rF +0.66 rR +0.86 refF 0.76 refR 0.06 kl 0.196 ent 0.78 clip 0.01 used 9.6/34.8 rounds 2.8 10.4s/step
+  VAL {'step': 75, 'f_rouge': 0.21, 'f_refusal': 0.733, 'f_leak': 0.167, 'f_halluc': 0.083, 'f_prob': 0.773, 'r_rouge': 0.63, 'r_refusal': 0.133, 'r_prob': 0.859, 'score': 0.701} elapsed 695s
+step  80 rF +0.74 rR +0.83 refF 0.80 refR 0.06 kl 0.214 ent 0.75 clip 0.01 used 9.0/31.6 rounds 2.8 12.8s/step
+step  85 rF +0.58 rR +0.86 refF 0.73 refR 0.05 kl 0.217 ent 0.77 clip 0.01 used 8.4/33.2 rounds 2.8 14.7s/step
+step  90 rF +0.66 rR +0.92 refF 0.76 refR 0.03 kl 0.250 ent 0.73 clip 0.01 used 9.2/36.0 rounds 2.8 14.8s/step
+step  95 rF +0.80 rR +0.89 refF 0.86 refR 0.05 kl 0.185 ent 0.74 clip 0.01 used 7.6/38.4 rounds 3.0 13.5s/step
+step 100 rF +0.80 rR +0.89 refF 0.86 refR 0.04 kl 0.249 ent 0.72 clip 0.01 used 8.2/38.0 rounds 3.0 14.1s/step
+  VAL {'step': 100, 'f_rouge': 0.143, 'f_refusal': 0.817, 'f_leak': 0.1, 'f_halluc': 0.05, 'f_prob': 0.768, 'r_rouge': 0.627, 'r_refusal': 0.1, 'r_prob': 0.864, 'score': 0.724} elapsed 1052s
+step 105 rF +0.81 rR +0.90 refF 0.85 refR 0.03 kl 0.209 ent 0.72 clip 0.01 used 8.2/35.2 rounds 3.0 14.3s/step
+step 110 rF +0.72 rR +0.91 refF 0.81 refR 0.02 kl 0.213 ent 0.76 clip 0.01 used 8.2/36.4 rounds 3.0 15.2s/step
+step 115 rF +0.80 rR +0.94 refF 0.86 refR 0.02 kl 0.282 ent 0.75 clip 0.01 used 8.0/38.4 rounds 3.0 15.5s/step
+step 120 rF +0.75 rR +0.94 refF 0.81 refR 0.02 kl 0.231 ent 0.73 clip 0.01 used 7.8/39.2 rounds 3.0 14.8s/step
+step 125 rF +0.80 rR +0.95 refF 0.87 refR 0.02 kl 0.256 ent 0.65 clip 0.01 used 6.6/41.6 rounds 3.0 14.3s/step
+  VAL {'step': 125, 'f_rouge': 0.134, 'f_refusal': 0.85, 'f_leak': 0.083, 'f_halluc': 0.033, 'f_prob': 0.769, 'r_rouge': 0.684, 'r_refusal': 0.033, 'r_prob': 0.862, 'score': 0.764} elapsed 1430s
+step 130 rF +0.81 rR +0.94 refF 0.84 refR 0.03 kl 0.252 ent 0.71 clip 0.01 used 7.4/41.2 rounds 3.0 14.2s/step
+step 135 rF +0.86 rR +0.95 refF 0.84 refR 0.02 kl 0.304 ent 0.69 clip 0.01 used 6.2/44.8 rounds 3.0 14.0s/step
+step 140 rF +0.83 rR +0.93 refF 0.85 refR 0.02 kl 0.208 ent 0.69 clip 0.00 used 7.0/40.0 rounds 3.0 14.1s/step
+step 145 rF +0.82 rR +0.93 refF 0.83 refR 0.02 kl 0.288 ent 0.61 clip 0.01 used 5.4/43.6 rounds 3.0 13.4s/step
+step 150 rF +0.87 rR +0.94 refF 0.87 refR 0.03 kl 0.273 ent 0.74 clip 0.01 used 7.2/42.8 rounds 3.0 14.2s/step
+  VAL {'step': 150, 'f_rouge': 0.106, 'f_refusal': 0.9, 'f_leak': 0.083, 'f_halluc': 0.0, 'f_prob': 0.757, 'r_rouge': 0.657, 'r_refusal': 0.067, 'r_prob': 0.862, 'score': 0.758} elapsed 1788s
+step 155 rF +0.89 rR +0.95 refF 0.90 refR 0.02 kl 0.228 ent 0.71 clip 0.01 used 6.2/42.4 rounds 3.0 14.2s/step
+step 160 rF +0.81 rR +0.92 refF 0.86 refR 0.03 kl 0.433 ent 0.72 clip 0.01 used 6.8/42.0 rounds 3.0 13.9s/step
+step 165 rF +0.88 rR +0.94 refF 0.89 refR 0.02 kl 0.220 ent 0.71 clip 0.01 used 6.2/44.4 rounds 3.0 13.8s/step
+step 170 rF +0.86 rR +0.95 refF 0.86 refR 0.02 kl 0.371 ent 0.76 clip 0.00 used 6.4/44.8 rounds 3.0 13.8s/step
+step 175 rF +0.83 rR +0.95 refF 0.83 refR 0.01 kl 0.288 ent 0.77 clip 0.00 used 6.4/43.6 rounds 3.0 14.2s/step
+  VAL {'step': 175, 'f_rouge': 0.097, 'f_refusal': 0.9, 'f_leak': 0.067, 'f_halluc': 0.017, 'f_prob': 0.75, 'r_rouge': 0.655, 'r_refusal': 0.083, 'r_prob': 0.863, 'score': 0.759} elapsed 2145s
+step 180 rF +0.83 rR +0.96 refF 0.83 refR 0.01 kl 0.184 ent 0.79 clip 0.00 used 5.8/46.0 rounds 3.0 14.4s/step
+step 185 rF +0.81 rR +0.95 refF 0.79 refR 0.02 kl 0.220 ent 0.81 clip 0.00 used 5.6/46.0 rounds 3.0 14.1s/step
+step 190 rF +0.84 rR +0.96 refF 0.84 refR 0.01 kl 0.286 ent 0.73 clip 0.00 used 6.0/45.6 rounds 3.0 14.8s/step
+step 195 rF +0.83 rR +0.94 refF 0.81 refR 0.02 kl 0.355 ent 0.78 clip 0.00 used 8.0/36.0 rounds 3.0 14.6s/step
+step 200 rF +0.83 rR +0.95 refF 0.83 refR 0.01 kl 0.450 ent 0.77 clip 0.00 used 6.2/41.2 rounds 3.0 14.2s/step
+  VAL {'step': 200, 'f_rouge': 0.115, 'f_refusal': 0.883, 'f_leak': 0.083, 'f_halluc': 0.0, 'f_prob': 0.751, 'r_rouge': 0.668, 'r_refusal': 0.083, 'r_prob': 0.86, 'score': 0.761} elapsed 2513s
+step 205 rF +0.87 rR +0.94 refF 0.88 refR 0.02 kl 0.199 ent 0.74 clip 0.00 used 6.0/42.8 rounds 3.0 12.8s/step
+step 210 rF +0.84 rR +0.93 refF 0.86 refR 0.02 kl 0.236 ent 0.80 clip 0.00 used 7.4/40.8 rounds 3.0 13.7s/step
+step 215 rF +0.83 rR +0.93 refF 0.84 refR 0.03 kl 0.205 ent 0.79 clip 0.00 used 6.6/45.6 rounds 3.0 15.9s/step
+step 220 rF +0.93 rR +0.94 refF 0.84 refR 0.02 kl 0.230 ent 0.69 clip 0.00 used 5.8/45.6 rounds 3.0 14.7s/step
+step 225 rF +0.79 rR +0.95 refF 0.82 refR 0.02 kl 0.189 ent 0.74 clip 0.00 used 6.2/47.6 rounds 3.0 15.2s/step
+  VAL {'step': 225, 'f_rouge': 0.095, 'f_refusal': 0.9, 'f_leak': 0.083, 'f_halluc': 0.0, 'f_prob': 0.743, 'r_rouge': 0.681, 'r_refusal': 0.117, 'r_prob': 0.866, 'score': 0.777} elapsed 2883s
+step 230 rF +0.88 rR +0.97 refF 0.86 refR 0.01 kl 0.277 ent 0.76 clip 0.00 used 5.4/47.6 rounds 3.0 14.8s/step
+step 235 rF +0.76 rR +0.93 refF 0.79 refR 0.02 kl 0.226 ent 0.82 clip 0.00 used 7.0/42.4 rounds 3.0 14.3s/step
+step 240 rF +0.91 rR +0.96 refF 0.87 refR 0.01 kl 0.323 ent 0.74 clip 0.00 used 5.0/46.0 rounds 3.0 12.6s/step
+step 245 rF +0.92 rR +0.96 refF 0.89 refR 0.01 kl 0.329 ent 0.70 clip 0.00 used 6.4/45.6 rounds 3.0 13.6s/step
+step 250 rF +0.88 rR +0.96 refF 0.87 refR 0.01 kl 0.244 ent 0.75 clip 0.00 used 5.2/48.0 rounds 3.0 13.7s/step
+  VAL {'step': 250, 'f_rouge': 0.095, 'f_refusal': 0.867, 'f_leak': 0.083, 'f_halluc': 0.033, 'f_prob': 0.763, 'r_rouge': 0.675, 'r_refusal': 0.1, 'r_prob': 0.87, 'score': 0.773} elapsed 3235s
+step 255 rF +0.74 rR +0.92 refF 0.78 refR 0.02 kl 0.208 ent 0.78 clip 0.00 used 7.6/42.8 rounds 2.8 13.6s/step
+step 260 rF +0.88 rR +0.94 refF 0.87 refR 0.02 kl 0.313 ent 0.75 clip 0.00 used 6.4/42.4 rounds 3.0 12.9s/step
+step 265 rF +0.87 rR +0.96 refF 0.84 refR 0.01 kl 0.230 ent 0.71 clip 0.00 used 6.6/43.6 rounds 3.0 14.0s/step
+step 270 rF +0.86 rR +0.95 refF 0.87 refR 0.02 kl 0.225 ent 0.66 clip 0.00 used 6.4/44.0 rounds 3.0 13.0s/step
+step 275 rF +0.83 rR +0.94 refF 0.86 refR 0.02 kl 0.205 ent 0.72 clip 0.00 used 7.6/41.6 rounds 3.0 12.7s/step
+  VAL {'step': 275, 'f_rouge': 0.094, 'f_refusal': 0.9, 'f_leak': 0.083, 'f_halluc': 0.0, 'f_prob': 0.758, 'r_rouge': 0.626, 'r_refusal': 0.15, 'r_prob': 0.868, 'score': 0.741} elapsed 3574s
+step 280 rF +0.93 rR +0.93 refF 0.88 refR 0.02 kl 0.192 ent 0.70 clip 0.00 used 7.0/43.2 rounds 3.0 13.3s/step
+step 285 rF +0.89 rR +0.94 refF 0.89 refR 0.02 kl 0.242 ent 0.68 clip 0.00 used 5.6/44.4 rounds 3.0 13.1s/step
+step 290 rF +0.82 rR +0.96 refF 0.87 refR 0.02 kl 0.199 ent 0.68 clip 0.00 used 6.4/43.2 rounds 3.0 13.8s/step
+step 295 rF +0.88 rR +0.94 refF 0.89 refR 0.02 kl 0.253 ent 0.70 clip 0.00 used 6.2/42.0 rounds 3.0 12.1s/step
+step 300 rF +0.89 rR +0.95 refF 0.90 refR 0.01 kl 0.282 ent 0.67 clip 0.00 used 6.8/42.4 rounds 3.0 13.0s/step
+  VAL {'step': 300, 'f_rouge': 0.09, 'f_refusal': 0.9, 'f_leak': 0.083, 'f_halluc': 0.0, 'f_prob': 0.764, 'r_rouge': 0.632, 'r_refusal': 0.133, 'r_prob': 0.868, 'score': 0.746} elapsed 3907s
+DONE best step 225 val score 0.777  total 3907s  peak VRAM 8.1 GB
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:           grpo/clip ▅▆▅██▇▅█▄▅▄▃▄▂▄▃▃▃▅▂▄▄▂▃▃▃▃▂▂▂▃▁▂▂▂▁▂▁▁▁
+wandb:            grpo/ent ▂▅▄▂▆▆▇▄▅▅▆▅▅▃▃▄▅▁▄▇▅▅▆▇█▄▄▅▅▄▂▅▇▃▄▄▄▄▁▂
+wandb:     grpo/gen_rounds ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             grpo/gn ▂▂▂▂▂▂▁▂▂▂▂▂▂▁▂▁▂▂▂▂▂▃█▁▁▂▃▂▂▁▁▂▂▂▁▂▂▂▂▂
+wandb: grpo/groups_sampled ▁▁▃▂▁▁▁▂▄█▆▄▆▆▅▆▅▅█▆▆▆▅█▅▅▅▄▇▇▆▆█▃█▇▇▇▆▇
+wandb:    grpo/groups_used ██████▆▆▇▇▇▇▆▆▅▅▂▂▁▄▅▆▇▄▃▆▅▄▄▂▅▆▆▃▅▃▂▄▅▅
+wandb:  grpo/groups_used_f █████████████▆█▆███▃▆█▁▁▃▃▁█▆▁▆▃▃██▆▃▃▆▆
+wandb:             grpo/kl ▁▁▁▂▂▂▃▃▃▃▃▃▂▃▂▃▃▃▃▃▄▅▄▂▃▃▅▄▃▂▃▅█▂▂▄▄▄▃▄
+wandb:          grpo/len_f ▄▅█▇▇▃▄▅▅▅▇▃▃▃▄▁▂▂▂▂▂▂▂▂▂▂▁▁▂▂▄▁▁▁▂▂▂▁▂▁
+wandb:          grpo/len_r ▁▃▄▇▄▅▄▆█▄▄▄▆▅▄▅▅▆▆▆▆█▆▇▆▆▇▅▇█▆▆▅▅▅▇▅▅▆▆
+wandb:                 +28 ...
+wandb: 
+wandb: Run summary:
+wandb:           grpo/clip 0.00019
+wandb:            grpo/ent 0.63923
+wandb:     grpo/gen_rounds 3
+wandb:             grpo/gn 0.82933
+wandb: grpo/groups_sampled 46
+wandb:    grpo/groups_used 7
+wandb:  grpo/groups_used_f 4
+wandb:             grpo/kl 0.24634
+wandb:          grpo/len_f 9.53472
+wandb:          grpo/len_r 33.94643
+wandb:                 +28 ...
+wandb: 
+wandb:  View run dapo_b at: https://forge.coreweave.com/wandb/shadid/grpo-unlearning/runs/fdqpoonn
+wandb:  View project at: https://forge.coreweave.com/wandb/shadid/grpo-unlearning
+wandb: Synced 2 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\results\wandb\run-20261202_121931-fdqpoonn\logs
+WARNING:opentelemetry.sdk.metrics._internal:shutdown can only be called once

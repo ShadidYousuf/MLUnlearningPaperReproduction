@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets (copy .env.example to .env and fill in locally)
+.env
+
+# Model weights and LoRA checkpoints (large; recreated by the training scripts)
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+
+# Local Weights & Biases run files
+wandb/
+results/wandb/
+
+# Downloaded NLTK / Hugging Face data
+nltk_data/
+.cache/
+
+# Report is kept outside this codebase
+report/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

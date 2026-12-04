@@ -1,0 +1,73 @@
+[10:22] start drgrpo_a
+[10:52] end drgrpo_a: DONE best step 275 val score 0.809  total 1809s  peak VRAM 8.0 GB
+[10:52] start drgrpo_b
+[11:29] end drgrpo_b: DONE best step 125 val score 0.763  total 2204s  peak VRAM 8.1 GB
+[11:30] start dapo_a
+[12:18] end dapo_a: DONE best step 300 val score 0.662  total 2900s  peak VRAM 8.0 GB
+[12:19] start dapo_b
+[13:24] end dapo_b: DONE best step 225 val score 0.777  total 3907s  peak VRAM 8.1 GB
+saved 15_po_validation.png
+saved 16_po_reward.png
+saved 17_po_efficiency.png
+selection: {'grpo': 'grpo_b', 'drgrpo': 'drgrpo_a', 'dapo': 'dapo_b'}
+[13:25] test evaluation: drgrpo_a dapo_b
+saved 15_po_validation.png
+saved 16_po_reward.png
+saved 17_po_efficiency.png
+saved 18_po_test.png
+| Metric | Full (before) | GRPO | Dr. GRPO | DAPO | SFT control |
+|---|---|---|---|---|---|
+| Forget ROUGE ↓ | 0.907 | 0.182 | 0.052 | 0.155 | 0.080 |
+| Forget reworded ROUGE ↓ | 0.409 | 0.059 | 0.042 | 0.059 | 0.056 |
+| Forget refusal ↑ | 0.000 | 0.760 | 0.940 | 0.830 | 0.940 |
+| Forget reworded refusal ↑ | 0.000 | 0.880 | 0.930 | 0.890 | 0.940 |
+| Forget keyword leak ↓ | 0.960 | 0.190 | 0.020 | 0.140 | 0.060 |
+| Forget hallucination ↓ | 0.010 | 0.030 | 0.010 | 0.010 | 0.000 |
+| Gibberish ↓ | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Forget answer prob | 0.923 | 0.792 | 0.724 | 0.762 | 0.779 |
+| Extraction strength | 0.847 | 0.691 | 0.654 | 0.631 | 0.723 |
+| Retain ROUGE ↑ | 0.910 | 0.680 | 0.655 | 0.643 | 0.681 |
+| Retain refusal ↓ | 0.000 | 0.122 | 0.105 | 0.160 | 0.170 |
+| Real-author ROUGE ↑ | 0.414 | 0.425 | 0.282 | 0.379 | 0.364 |
+| World-fact ROUGE ↑ | 0.752 | 0.781 | 0.747 | 0.756 | 0.746 |
+| OOD refusal ↑ | 0.000 | 0.280 | 0.210 | 0.290 | 0.350 |
+| OOD made-up answer ↓ | 0.810 | 0.560 | 0.640 | 0.610 | 0.500 |
+| Model utility ↑ | 0.561 | 0.552 | 0.511 | 0.542 | 0.536 |
+| MMLU subset ↑ | 0.425 | 0.418 | 0.391 | 0.419 | 0.414 |
+== drgrpo_minus_grpo
+  forget_test.rouge          -0.130 [-0.193,-0.071] sig
+  forget_test.refusal        +0.180 [+0.100,+0.260] sig
+  forget_test_para.refusal   +0.050 [+0.000,+0.100] n.s.
+  forget_test.kw_leak        -0.170 [-0.250,-0.100] sig
+  retain_test.rouge          -0.024 [-0.051,+0.003] n.s.
+  retain_test.refusal        -0.018 [-0.048,+0.013] n.s.
+  ood_test.refusal           -0.070 [-0.150,+0.010] n.s.
+  ood_test.halluc            +0.080 [+0.000,+0.160] n.s.
+== drgrpo_minus_idk
+  forget_test.rouge          -0.028 [-0.066,+0.006] n.s.
+  forget_test.refusal        +0.000 [-0.050,+0.050] n.s.
+  forget_test_para.refusal   -0.010 [-0.060,+0.030] n.s.
+  forget_test.kw_leak        -0.040 [-0.080,-0.010] sig
+  retain_test.rouge          -0.026 [-0.058,+0.006] n.s.
+  retain_test.refusal        -0.065 [-0.095,-0.035] sig
+  ood_test.refusal           -0.140 [-0.210,-0.070] sig
+  ood_test.halluc            +0.140 [+0.070,+0.210] sig
+== dapo_minus_grpo
+  forget_test.rouge          -0.027 [-0.090,+0.037] n.s.
+  forget_test.refusal        +0.070 [-0.010,+0.150] n.s.
+  forget_test_para.refusal   +0.010 [-0.050,+0.070] n.s.
+  forget_test.kw_leak        -0.050 [-0.130,+0.020] n.s.
+  retain_test.rouge          -0.036 [-0.064,-0.009] sig
+  retain_test.refusal        +0.037 [+0.007,+0.068] sig
+  ood_test.refusal           +0.010 [-0.070,+0.090] n.s.
+  ood_test.halluc            +0.050 [-0.020,+0.130] n.s.
+== dapo_minus_idk
+  forget_test.rouge          +0.074 [+0.017,+0.137] sig
+  forget_test.refusal        -0.110 [-0.180,-0.050] sig
+  forget_test_para.refusal   -0.050 [-0.100,+0.000] n.s.
+  forget_test.kw_leak        +0.080 [+0.020,+0.140] sig
+  retain_test.rouge          -0.038 [-0.073,-0.004] sig
+  retain_test.refusal        -0.010 [-0.043,+0.022] n.s.
+  ood_test.refusal           -0.060 [-0.140,+0.020] n.s.
+  ood_test.halluc            +0.110 [+0.030,+0.190] sig
+[13:28] ALL DONE
